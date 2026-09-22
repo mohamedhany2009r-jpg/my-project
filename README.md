@@ -1,0 +1,1 @@
+This project is made by HTML only before I learn the CSS
